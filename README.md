@@ -26,7 +26,7 @@ Currently supports **B = 64** and **B = 128** block sizes (64-bit and 128-bit in
 git clone https://github.com/yourname/multiFSPBWT.git
 cd multiFSPBWT
 mkdir build && cd build
-cmake .. -DCMAKE_BUILD_TYPE=Release
+cmake .. 
 make          # Linux
 ```
 
