@@ -1,4 +1,3 @@
-```markdown
 # multiFSPBWT
 **Multi-level Fuzzy Succinct Panel BWT for Ultra-long IBD Segment Detection**
 
@@ -104,4 +103,5 @@ MIT License
 ## Author
 
 Cui
+
 Email: 1971284185@qq.com
