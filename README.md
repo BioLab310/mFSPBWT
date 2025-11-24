@@ -18,7 +18,7 @@ Currently supports **B = 64** and **B = 128** block sizes (64-bit and 128-bit in
 
 - CMake ≥ 3.28
 - C++14-compatible compiler (GCC ≥ 9 or Clang ≥ 10 recommended)
-- Linux / macOS / WSL2
+- Linux 
 
 ### Build Instructions
 
@@ -27,7 +27,7 @@ git clone https://github.com/yourname/multiFSPBWT.git
 cd multiFSPBWT
 mkdir build && cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release
-make          # Linux/macOS
+make          # Linux
 ```
 
 The build produces a single static executable: `multiFSPBWT`
